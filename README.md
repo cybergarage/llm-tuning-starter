@@ -8,8 +8,8 @@
 第1章はOllamaで固定モデルから一文を生成し、第8章はMLXで架空の日本語チケットを使ってLoRAの前後を比較します。両言語で同じコードを使います。
 
 ```sh
-git clone --branch ja-preview-1 https://github.com/cybergarage/local-llm-tuning-starter.git
-cd local-llm-tuning-starter
+git clone --branch ja-preview-1 https://github.com/cybergarage/llm-tuning-starter.git
+cd llm-tuning-starter
 ```
 
 `ja-preview-1` は日本語先行版の固定スナップショットです。書籍の刊行版に対応するタグは刊行時に案内します。モデル本体、学習済みアダプター、実行ログ、書籍原稿はこのリポジトリに含めません。
