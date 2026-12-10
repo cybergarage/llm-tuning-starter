@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "category",
+    "priority",
+    "evidence"
+  ],
+  "properties": {
+    "category": {
+      "enum": [
+        "billing",
+        "access",
+        "delivery",
+        "unknown"
+      ]
+    },
+    "priority": {
+      "enum": [
+        "urgent",
+        "normal",
+        "hold"
+      ]
+    },
+    "evidence": {
+      "enum": [
+        "S1",
+        "S2"
+      ]
+    }
+  }
+}
